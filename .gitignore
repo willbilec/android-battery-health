@@ -1,0 +1,21 @@
+# Local Android and IDE state
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+
+# Local test/debug artifacts
+screen.png
+batteryhealth-ui.xml
+
+# Signing material
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
